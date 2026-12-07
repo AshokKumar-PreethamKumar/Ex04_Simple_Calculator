@@ -331,7 +331,7 @@ body {
 ```
 
 ## OUTPUT
-A responsive, minimalistic Simple Calculator built with React that supports addition, subtraction, multiplication, division, decimal input, delete, and clear operations.
+![alt text](image.png)
 
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
